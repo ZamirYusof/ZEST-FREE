@@ -34,7 +34,7 @@ BEGIN FEATURE
 END FEATURE
 ```
 
-If uploads are unavailable, or the reply only lists scenario titles, use the copy-and-paste option below.
+If uploads are unavailable, or the reply stops at the overview without the full CSV, use the copy-and-paste option below.
 
 ### Option 2: Copy and paste the generator prompt
 
@@ -55,8 +55,8 @@ ZEST FREE applies the relevant black-box test design techniques from the [ISTQB 
 
 ### Check and save your test suite
 
-1. Check that the suite covers each acceptance criterion in your chosen work item. Every scenario should include numbered steps and an expected result.
-2. The reply should start with the full CSV. If ChatGPT also provides a download, save it using the filename for your chosen demo above. To save the inline CSV, use the block's copy button, paste the contents into a plain-text editor, and save as UTF-8 with that filename. In Windows Notepad, choose **All files** under **Save as type** to avoid adding `.txt`. Open the file in Excel or another spreadsheet app. If it opens in one column, import it with a comma delimiter.
+1. Use the overview to scan the scenario count, acceptance criteria coverage, and scenario types. Check the full CSV below it for numbered steps and an expected result for every scenario.
+2. The complete CSV should be in the same reply as the overview. If ChatGPT also provides a download, save it using the filename for your chosen demo above. To save the inline CSV, use the block's copy button, paste the contents into a plain-text editor, and save as UTF-8 with that filename. In Windows Notepad, choose **All files** under **Save as type** to avoid adding `.txt`. Open the file in Excel or another spreadsheet app. If it opens in one column, import it with a comma delimiter.
 3. Open the site linked in your chosen work item and run the generated steps using its test data.
 
 For a feature of your own, replace the placeholder with what the user does, the business rules, and what should happen on success or failure. A title helps name the CSV. If ChatGPT asks for missing details, answer in that conversation.
