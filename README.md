@@ -27,14 +27,16 @@ Can you spot a test ZEST FREE misses? Pick either demo and put your test design 
 3. Copy the message below into the same chat. Replace the bracketed line with your feature description or the text from your [chosen demo work item](#choose-a-demo). Send the message with the file attached.
 
 ```text
-Use the ZEST FREE instructions in the attached zestfree.md to generate manual test scenarios for the feature description below. Follow the attached instructions for CSV output.
+Use the ZEST FREE instructions in the attached zestfree.md and generate the complete manual test suite for the feature below. When the requirements are sufficient, start your reply with one fenced CSV code block containing every scenario and this header:
+Scenario ID,Title,Requirement,Preconditions,Test Data,Steps,Expected Result
+Every row must include numbered executable steps and an observable expected result supported by the work item. Show the full CSV in this reply, even if you also attach a downloadable copy. Skip dashboards, scenario overviews, and follow-up buttons.
 
 BEGIN FEATURE
 [Paste your feature title, description, and any acceptance criteria here.]
 END FEATURE
 ```
 
-If uploads are unavailable or you reach your upload limit, use the copy-and-paste option below.
+If uploads are unavailable, or the reply only lists scenario titles, use the copy-and-paste option below.
 
 ### Option 2: Copy and paste the generator prompt
 
@@ -56,7 +58,7 @@ ZEST FREE applies the relevant black-box test design techniques from the [ISTQB 
 ### Check and save your test suite
 
 1. Check that the suite covers each acceptance criterion in your chosen work item. Every scenario should include numbered steps and an expected result.
-2. If ChatGPT provides a download, save it using the filename for your chosen demo above. If it returns a CSV code block, use the block's copy button, paste the contents into a plain-text editor, and save as UTF-8 with that filename. In Windows Notepad, choose **All files** under **Save as type** to avoid adding `.txt`. Open the file in Excel or another spreadsheet app. If it opens in one column, import it with a comma delimiter.
+2. The reply should start with the full CSV. If ChatGPT also provides a download, save it using the filename for your chosen demo above. To save the inline CSV, use the block's copy button, paste the contents into a plain-text editor, and save as UTF-8 with that filename. In Windows Notepad, choose **All files** under **Save as type** to avoid adding `.txt`. Open the file in Excel or another spreadsheet app. If it opens in one column, import it with a comma delimiter.
 3. Open the site linked in your chosen work item and run the generated steps using its test data.
 
 For a feature of your own, replace the placeholder with what the user does, the business rules, and what should happen on success or failure. A title helps name the CSV. If ChatGPT asks for missing details, answer in that conversation.
