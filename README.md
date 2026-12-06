@@ -52,6 +52,8 @@ Generated scenarios can vary between runs. Check them against the feature before
 
 ## ZEST PRO
 
+**ZEST PRO is currently in development.**
+
 ZEST PRO builds on the same test design techniques with more evidence, repeatable test setup, and a coverage audit.
 
 | During generation | ZEST FREE | ZEST PRO |
