@@ -26,6 +26,17 @@ If uploads are unavailable or you reach your upload limit, use the copy-and-past
 2. Open a new chat at [ChatGPT](https://chatgpt.com/). Paste the prompt into the message box and leave it unsent.
 3. Replace the bracketed placeholder at the bottom with the text from the [fictional guest checkout example](examples/guest-checkout.md). Keep the two delimiter lines around your description, then send the message.
 
+### How ZEST FREE designs tests
+
+ZEST FREE applies the relevant black-box test design techniques from the [ISTQB Foundation Level syllabus, section 4.2](https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf#page=39). The results include a short note linking the techniques used to example scenario IDs.
+
+| Technique | How it helps | Checkout example |
+| --- | --- | --- |
+| Equivalence partitioning | Pick a representative value from each group expected to behave the same way. | Compare a valid email with a blank email while the other required fields are valid. |
+| Boundary value analysis | Test where a rule changes. | Check shipping at RM99.99, RM100.00, and RM100.01. |
+| Decision table testing | Check the combinations of conditions that drive different outcomes. | With delivery details complete, compare approved and declined payment. With a required field blank, verify that placing the order is blocked. |
+| State transition testing | Check what changes after an event and what the user can do next. | Decline a payment, verify that the cart and delivery details are retained, then retry with a different card. |
+
 ### Check and save your test suite
 
 1. Check the generated scenarios for guest access, all four required fields, shipping at RM99.99, RM100.00, and RM100.01, and approved and declined payments with a retry. The prompt aims for 5–10 scenarios for a feature of this size. The count can vary when ChatGPT splits a flow into separate scenarios.
@@ -41,4 +52,13 @@ Generated scenarios can vary between runs. Check them against the feature before
 
 ## ZEST PRO
 
-Test suite review, native skill installation, team configuration, and advanced integrations are reserved for ZEST PRO.
+ZEST PRO builds on the same test design techniques with more evidence, repeatable test setup, and a coverage audit.
+
+| During generation | ZEST FREE | ZEST PRO |
+| --- | --- | --- |
+| Evidence and scope | Uses the description and acceptance criteria you supply. | Can also use work items and selected pull-request changes through supported integrations. It confirms the test scope and identifies evidence gaps before generation. |
+| Test setup and regression coverage | Derives scenarios from the stated behavior. | Can use selected team context for navigation, define reusable test data and reset steps, and target neighboring flows affected by the change. |
+| Coverage checks | Links scenarios to requirements and shows which techniques were used. | Audits the generated suite for missing coverage, duplicates, unsupported outcomes, and high-risk regressions. |
+| CSV output | Provides a simple CSV with one row per scenario. | Provides a structured export with separate actions and expected results for each step, with validation when the local helper is available. |
+
+ZEST PRO also adds standalone test suite review, native skill installation, team configuration, and advanced integrations.
