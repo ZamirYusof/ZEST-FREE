@@ -11,6 +11,15 @@ Turn a plain-language feature description into manual software test scenarios in
 | [SauceDemo checkout](examples/saucedemo-checkout.md) | Cart, checkout validation, totals, cancellation, and order confirmation | `ZEST_completeaswaglabscheckout.csv` |
 | [TodoMVC task management](examples/todomvc-task-management.md) | Adding and editing tasks, completion, filters, clearing completed tasks, and refresh persistence | `ZEST_manageatodomvctasklist.csv` |
 
+### Take the ZEST FREE challenge
+
+Can you spot a test ZEST FREE misses? Pick either demo and put your test design skills to the test.
+
+1. Write your own scenarios before seeing the generated suite. Include the steps and expected result for each scenario.
+2. Give ZEST FREE the same demo work item using either option below.
+3. Compare both suites against the acceptance criteria. Which edge cases did each catch? Are any steps hard to follow or expected results unsupported by the work item?
+4. Pick a scenario that appears in only one suite and run it on the demo site. See what it reveals about the feature.
+
 ### Option 1: Upload `zestfree.md`
 
 1. Open [`zestfree.md`](zestfree.md) on GitHub and click the download icon at the top right of the file view.
