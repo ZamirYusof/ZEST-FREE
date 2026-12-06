@@ -54,13 +54,4 @@ Generated scenarios can vary between runs. Check them against the feature before
 
 **ZEST PRO is currently in development.**
 
-ZEST PRO builds on the same test design techniques with more evidence, repeatable test setup, and a coverage audit.
-
-| During generation | ZEST FREE | ZEST PRO |
-| --- | --- | --- |
-| Evidence and scope | Uses the description and acceptance criteria you supply. | Can also use work items and selected pull-request changes through supported integrations. It confirms the test scope and identifies evidence gaps before generation. |
-| Test setup and regression coverage | Derives scenarios from the stated behavior. | Can use selected team context for navigation, define reusable test data and reset steps, and target neighboring flows affected by the change. |
-| Coverage checks | Links scenarios to requirements and shows which techniques were used. | Audits the generated suite for missing coverage, duplicates, unsupported outcomes, and high-risk regressions. |
-| CSV output | Provides a simple CSV with one row per scenario. | Provides a structured export with separate actions and expected results for each step, with validation when the local helper is available. |
-
-ZEST PRO also adds standalone test suite review, native skill installation, team configuration, and advanced integrations.
+ZEST PRO is designed to be a smarter version of ZEST FREE that works alongside you like a senior QA, helping you decide what matters most to test.
