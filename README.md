@@ -4,14 +4,14 @@ Turn a plain-language feature description into manual software test scenarios in
 
 ## Getting started
 
-### Option 1: Upload `prompt.md`
+### Option 1: Upload `zestfree.md`
 
-1. Open [`prompt.md`](prompt.md) on GitHub and click the download icon at the top right of the file view.
-2. Open a new chat at [ChatGPT](https://chatgpt.com/). Click **+** next to the message box, choose **Add photos & files**, and select the downloaded `prompt.md`.
+1. Open [`zestfree.md`](zestfree.md) on GitHub and click the download icon at the top right of the file view.
+2. Open a new chat at [ChatGPT](https://chatgpt.com/). Click **+** next to the message box, choose **Add photos & files**, and select the downloaded `zestfree.md`.
 3. Copy the message below into the same chat. Replace the bracketed line with your feature description or the text from the [fictional guest checkout example](examples/guest-checkout.md). Send the message with the file attached.
 
 ```text
-Use the ZEST FREE instructions in the attached prompt.md to generate manual test scenarios for the feature description below. Follow the attached instructions for CSV output.
+Use the ZEST FREE instructions in the attached zestfree.md to generate manual test scenarios for the feature description below. Follow the attached instructions for CSV output.
 
 BEGIN FEATURE
 [Paste your feature title, description, and any acceptance criteria here.]
@@ -22,7 +22,7 @@ If uploads are unavailable or you reach your upload limit, use the copy-and-past
 
 ### Option 2: Copy and paste the generator prompt
 
-1. Open the [generator prompt](prompt.md) and copy the text inside the code block.
+1. Open the [generator prompt](zestfree.md) and copy the text inside the code block.
 2. Open a new chat at [ChatGPT](https://chatgpt.com/). Paste the prompt into the message box and leave it unsent.
 3. Replace the bracketed placeholder at the bottom with the text from the [fictional guest checkout example](examples/guest-checkout.md). Keep the two delimiter lines around your description, then send the message.
 
