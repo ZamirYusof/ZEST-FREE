@@ -27,9 +27,7 @@ Can you spot a test ZEST FREE misses? Pick either demo and put your test design 
 3. Copy the message below into the same chat. Replace the bracketed line with your feature description or the text from your [chosen demo work item](#choose-a-demo). Send the message with the file attached.
 
 ```text
-Use the ZEST FREE instructions in the attached zestfree.md and generate the complete manual test suite for the feature below. When the requirements are sufficient, start your reply with one fenced CSV code block containing every scenario and this header:
-Scenario ID,Title,Requirement,Preconditions,Test Data,Steps,Expected Result
-Every row must include numbered executable steps and an observable expected result supported by the work item. Show the full CSV in this reply, even if you also attach a downloadable copy. Skip dashboards, scenario overviews, and follow-up buttons.
+Use the instructions and output format in the attached zestfree.md to generate the complete manual test suite for the feature below.
 
 BEGIN FEATURE
 [Paste your feature title, description, and any acceptance criteria here.]
