@@ -8,7 +8,7 @@ Turn a plain-language feature description into manual software test scenarios in
 
 1. Open [`zestfree.md`](zestfree.md) on GitHub and click the download icon at the top right of the file view.
 2. Open a new chat at [ChatGPT](https://chatgpt.com/). Click **+** next to the message box, choose **Add photos & files**, and select the downloaded `zestfree.md`.
-3. Copy the message below into the same chat. Replace the bracketed line with your feature description or the text from the [fictional guest checkout example](examples/guest-checkout.md). Send the message with the file attached.
+3. Copy the message below into the same chat. Replace the bracketed line with your feature description or the text from the [SauceDemo checkout example](examples/saucedemo-checkout.md). Send the message with the file attached.
 
 ```text
 Use the ZEST FREE instructions in the attached zestfree.md to generate manual test scenarios for the feature description below. Follow the attached instructions for CSV output.
@@ -24,7 +24,7 @@ If uploads are unavailable or you reach your upload limit, use the copy-and-past
 
 1. Open the [generator prompt](zestfree.md) and copy the text inside the code block.
 2. Open a new chat at [ChatGPT](https://chatgpt.com/). Paste the prompt into the message box and leave it unsent.
-3. Replace the bracketed placeholder at the bottom with the text from the [fictional guest checkout example](examples/guest-checkout.md). Keep the two delimiter lines around your description, then send the message.
+3. Replace the bracketed placeholder at the bottom with the text from the [SauceDemo checkout example](examples/saucedemo-checkout.md). Keep the two delimiter lines around your description, then send the message.
 
 ### How ZEST FREE designs tests
 
@@ -32,15 +32,16 @@ ZEST FREE applies the relevant black-box test design techniques from the [ISTQB 
 
 | Technique | How it helps | Checkout example |
 | --- | --- | --- |
-| Equivalence partitioning | Pick a representative value from each group expected to behave the same way. | Compare a valid email with a blank email while the other required fields are valid. |
-| Boundary value analysis | Test where a rule changes. | Check shipping at RM99.99, RM100.00, and RM100.01. |
-| Decision table testing | Check the combinations of conditions that drive different outcomes. | With delivery details complete, compare approved and declined payment. With a required field blank, verify that placing the order is blocked. |
-| State transition testing | Check what changes after an event and what the user can do next. | Decline a payment, verify that the cart and delivery details are retained, then retry with a different card. |
+| Equivalence partitioning | Pick a representative value from each group expected to behave the same way. | Compare a filled first name with a blank first name while the other required fields are filled. |
+| Boundary value analysis | Test where a rule changes. | Check shipping at RM99.99, RM100.00, and RM100.01 in the [fictional checkout example](examples/guest-checkout.md). |
+| Decision table testing | Check the combinations of conditions that drive different outcomes. | Check that completing all three checkout fields opens the overview and that leaving each field blank triggers its own error. |
+| State transition testing | Check what changes after an event and what the user can do next. | Cancel from the information page to return to the cart with the item retained. Finish from the overview to reach confirmation and clear the cart. |
 
 ### Check and save your test suite
 
-1. Check the generated scenarios for guest access, all four required fields, shipping at RM99.99, RM100.00, and RM100.01, and approved and declined payments with a retry. The prompt aims for 5–10 scenarios for a feature of this size. The count can vary when ChatGPT splits a flow into separate scenarios.
-2. If ChatGPT provides a download, save it as `ZEST_completeguestcheckout.csv`. If it returns a CSV code block, use the block's copy button, paste the contents into a plain-text editor, and save as UTF-8 with that filename. In Windows Notepad, choose **All files** under **Save as type** to avoid adding `.txt`. Open the file in Excel or another spreadsheet app. If it opens in one column, import it with a comma delimiter.
+1. For the SauceDemo example, check that the suite covers adding the backpack, validation for each of the three required fields, the order totals, cancellation, and order confirmation. Expect about seven scenarios. Each should include numbered steps and an expected result.
+2. If ChatGPT provides a download, save it as `ZEST_completeaswaglabscheckout.csv`. If it returns a CSV code block, use the block's copy button, paste the contents into a plain-text editor, and save as UTF-8 with that filename. In Windows Notepad, choose **All files** under **Save as type** to avoid adding `.txt`. Open the file in Excel or another spreadsheet app. If it opens in one column, import it with a comma delimiter.
+3. Open [SauceDemo](https://www.saucedemo.com/) and run the generated steps using the demo login and test data in the example.
 
 For a feature of your own, replace the placeholder with what the user does, the business rules, and what should happen on success or failure. A title helps name the CSV. If ChatGPT asks for missing details, answer in that conversation.
 
