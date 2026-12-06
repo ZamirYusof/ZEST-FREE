@@ -23,11 +23,11 @@ Can you spot a test ZEST FREE misses? Pick either demo and put your test design 
 ### Option 1: Upload `zestfree.md`
 
 1. Open [`zestfree.md`](zestfree.md) on GitHub and click the download icon at the top right of the file view.
-2. Open a new chat at [ChatGPT](https://chatgpt.com/). Click **+** next to the message box, choose **Add photos & files**, and select the downloaded `zestfree.md`.
+2. Open a new chat at [ChatGPT](https://chatgpt.com/). Click **+** next to the message box, choose **Add photos & files**, and select the Markdown file you just downloaded. If it was saved as `zestfree (1).md` or another name, you can attach it as is.
 3. Copy the message below into the same chat. Replace the bracketed line with your feature description or the text from your [chosen demo work item](#choose-a-demo). Send the message with the file attached.
 
 ```text
-Use the instructions and output format in the attached zestfree.md to generate the complete manual test suite for the feature below.
+Use the ZEST FREE instructions and output format in the attached Markdown file to generate the complete manual test suite for the feature below.
 
 BEGIN FEATURE
 [Paste your feature title, description, and any acceptance criteria here.]
