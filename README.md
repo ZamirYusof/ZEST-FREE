@@ -63,6 +63,8 @@ ZEST FREE applies the relevant black-box test design techniques from the [ISTQB 
 
 For a feature of your own, replace the placeholder with what the user does, the business rules, and what should happen on success or failure. A title helps name the CSV. If ChatGPT asks for missing details, answer in that conversation.
 
+**Optional thinking setting.** Start with the default ChatGPT setting for the demos. For a work item with interacting business rules, many edge cases, or several state changes, try **Think** in the desktop message box or **Think harder** in the mobile **+** menu, if available. Check the resulting scenarios against the acceptance criteria either way. See the [ChatGPT Free Tier FAQ](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq).
+
 ## Data and limitations
 
 Use fictional or approved, anonymized descriptions. Content you share in chat goes to ChatGPT and is subject to your account's [data controls](https://help.openai.com/en/articles/7730893-data-controls-faq). ZEST FREE requires only a text chat.
